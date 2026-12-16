@@ -112,7 +112,7 @@ description: Как собирать, править и разбирать би�
 - **8. Массовые операции и ответы на запись:** 8.1–8.7 → `mcp-write.md`; 8.8 → `subprocesses.md`
 - **9. Публикация и живые изменения:** 9.1–9.10 → `mcp-draft-publish.md`
 - **10. Неоднозначные и противоречивые просьбы:** 10.1–10.7 → `requests.md`
-- **11. Элементы с особенностями:** 11.1–11.5 → `el-common.md`; 11.6–11.9, 11.48–11.49 → `webhooks.md`; 11.10–11.12, 11.21–11.23 → `subprocesses.md`; 11.13–11.14, 11.40–11.47, 11.54–11.60 → `el-messages.md`; 11.15–11.17, 11.31–11.39, 11.73 → `el-forms-and-code.md`; 11.18–11.20, 11.50–11.53 → `el-flow.md`; 11.24–11.26 → `outcomes.md`; 11.27–11.30 → `branches.md`; 11.61–11.72 → `data-passing.md`
+- **11. Элементы с особенностями:** 11.1–11.5 → `el-common.md`; 11.6–11.9, 11.48–11.49 → `webhooks.md`; 11.10–11.12, 11.21–11.23 → `subprocesses.md`; 11.13–11.14, 11.40–11.47, 11.54–11.60 → `el-messages.md`; 11.15–11.17, 11.31–11.39, 11.73–11.74 → `el-forms-and-code.md`; 11.18–11.20, 11.50–11.53 → `el-flow.md`; 11.24–11.26 → `outcomes.md`; 11.27–11.30 → `branches.md`; 11.61–11.72 → `data-passing.md`
 
 **Принципы хорошего процесса:** 1, 8 → `start.md`; 2, 3 → `outcomes.md`; 4 → `design-basics.md`; 5 → `branches.md`; 6 → `tasks.md`; 7 → `retries.md`; 9, 11 → `values.md`; 10 → `params.md`; 12 → `subprocesses.md`; 13 → `webhooks.md`; 14 → `mcp-check.md`; 15 → `task-discipline.md`.
 

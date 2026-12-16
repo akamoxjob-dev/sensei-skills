@@ -19,6 +19,7 @@ description: Раскрашивает схему процесса Sensei пря�
 - Браузер, где человек вошёл в Sensei (`my.sensei.plus`): Chrome DevTools MCP или Claude в Chrome.
 - Номер аккаунта и номер процесса. Ссылка на конструктор: `https://my.sensei.plus/constructor/{account_id}/{process_id}`.
 - Для проверки «срабатывал ли блок» — ключ API Sensei в переменной окружения `SENSEI_TOKEN` (заголовок `X-Auth-Sensei-Token`). Нет ключа — раскраска работает и без него, проверку срабатываний сделай по Branch Analytics в интерфейсе или скажи, что не проверено.
+- Для `scripts/orphans.py` — Python и библиотека `httpx`.
 
 ## Порядок работы
 

@@ -114,13 +114,15 @@ async () => {
   if (!lg) { lg = document.createElement("div"); lg.id = "rainbow-legend"; document.body.appendChild(lg); }
   lg.style.cssText = "position:fixed;top:70px;right:12px;z-index:99999;background:#fff;border:1px solid #999;border-radius:8px;padding:10px 12px;font:12px/1.35 sans-serif;max-width:360px;max-height:80vh;overflow:auto;box-shadow:0 2px 10px rgba(0,0,0,.2)";
   const sw = (css) => `<span style="display:inline-block;width:14px;height:10px;${css};margin-right:6px;vertical-align:middle"></span>`;
-  lg.innerHTML = `<b>Ветки от «${hubLabel}»</b><br>` +
-    branches.map((b) => `<div>${sw("background:" + b.color)}${b.name}</div>`).join("") +
+  // подписи со схемы выводим как текст, не как разметку
+  const esc = (s) => String(s == null ? "" : s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  lg.innerHTML = `<b>Ветки от «${esc(hubLabel)}»</b><br>` +
+    branches.map((b) => `<div>${sw("background:" + b.color)}${esc(b.name)}</div>`).join("") +
     `<hr style="margin:6px 0"><div>${sw("outline:3px double #000")}центр (от него ветки)</div>` +
     `<div>${sw("outline:2px dashed #000")}общий блок — сюда сходятся несколько веток (кольца их цветов)</div>` +
     `<div>${sw("outline:2px dashed " + ORPHAN_COLOR)}оторванный вход — проверить по аналитике, срабатывал ли</div>` +
     `<div>маленький блок = ссылка на блок, нарисованный в другом месте; рамка — цвет ветки, которая в него ведёт</div>` +
-    (orphans.length ? `<div style="margin-top:4px"><b>Оторванные:</b> ${orphans.map((id) => id + " " + labelOf(big.get(id))).join("; ")}</div>` : "") +
+    (orphans.length ? `<div style="margin-top:4px"><b>Оторванные:</b> ${orphans.map((id) => esc(id + " " + labelOf(big.get(id)))).join("; ")}</div>` : "") +
     `<div style="color:#888;margin-top:4px">Только подсветка в браузере, схема не меняется. Обновить страницу — подсветка пропадёт.</div>`;
 
   return {
